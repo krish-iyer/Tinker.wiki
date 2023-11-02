@@ -1,6 +1,20 @@
 ## Tasks
- - [ ] Extend multi-ported register file
+ - [ ] Extend multi-ported register file @krish-iyer
  - [ ] Implement Devices with Unit tests
+   - [ ] Adder @MFShams
+   - [ ] Shifter @Rb-Ach
+   - [ ] Logic @krish-iyer
+   - [ ] Comparator @MFShams
+   - [ ] Divider @Rb-Ach
+   - [ ] Multiplier @krish-iyer
+   - [ ] Two's Compliment @MFShams
+   - [ ] Multi-ported Register File @Rb-Ach
+   - [ ] Multiplexer @krish-iyer
+   - [ ] Demultiplexer @MFShams
+   - [ ] Register @Rb-Ach 
+   - [ ] Control Array (mxn) @krish-iyer
+   - [ ] Add4 @MFShams
+   - [ ] Register File @Rb-Ach
  - [ ] Create connections between Devices
  - [ ] Define control signals for instruction issue
  - [ ] Testing individual instructions
