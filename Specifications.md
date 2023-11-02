@@ -6,94 +6,171 @@
  - We don't do unsigned operations
 
 ## Devices 
- - Adder
-   - Input  : 2, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : N/A
-   - Description : Adds two signed values
-   - Clk cycle : 1
- - Shifter
-   - Input  : 2, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : 0x00 (right), 0x01 (left), 2 bit
-   - Description : Sifts value at first port by value of the second port
-   - Clk cycle : 1
- - Logic
-   - Input  : 2, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : 0x00 (NOT), 0x01 (AND), 0x10 (OR), 0x11 (XOR), 2 bit
-   - Description : Bitwise operation
-   - Clk cycle : 1
-   - Note : In case when control signal 0x00, the second input port is ignored
- - Multiplier
-   - Input  : 2, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : N/A
-   - Description : Multiplies two signed values
-   - Clk cycle : 3
- - Divider
-   - Input  : 2, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : N/A
-   - Description : Divides two signed values
-   - Clk cycle : 8
- - Comparator
-   - Input  : 2, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : N/A
-   - Description : Compare two signed values, 0 if they are equal else 1
-   - Clk cycle : 1
- - Two's Compliment
-   - Input  : 1, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : N/A
-   - Description : Two's compliment
-   - Clk cycle : 1
- - Register File
-   - Input  : 2, 64 bit
-   - Output : 2, 64 bit
-   - Control Signal : 0x00 (NOP), 0x01 (R-), 0x10 (RR), 0x11 (W)
-   - Description : Stores 32 register and operate in accordance with control signal
-     - NOP : The register file is idle
-     - R- : Deference address in the first operand and give to first output
-     - RR : Deference both first and second operand and give to first and second output
-     - W : Store the value on the first operand into the address specified by second operand 
-   - Clk cycle : 1
-   - Note : Supports 2 Concurrent Reads and 1 Write. Error on same address in RR. 
- - Multi-ported Register File
-   - Input  : 4, 64 bit
-   - Output : 4, 64 bit
-   - Control Signal : Extend register file
-   - Description : 
-   - Clk cycle : 1
-   - Note : Supports 4 Concurrent Reads and 2 concurrent Write. Error on same address specified in the same operation. 
- - Multiplexer
-   - Input  : 4, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : 2 bit
-   - Description : Routes input depending on the control signal
-   - Clk cycle : 0.5
- - Demultiplexer
-   - Input  : 1, 64 bit
-   - Output : 4, 64 bit
-   - Control Signal : 2 bit
-   - Description : Routes input depending on the control signal
-   - Clk cycle : 0.5
- - Register
-   - Input  : 1, 64 bit
-   - Output : 1, 64 bit
-   - Control Signal : N/A
-   - Description : Holds a value outside register file
-   - Clk cycle : 0.5
- - Control Array (mxn)
-   - Input  : n, m bit
-   - Output : 1, m bit
-   - Control Signal : N/A
-   - Description : FIFO, pop at every clock. Used to control the flow.
-   - Clk cycle : 1
- - Add4
-   - Input  : 1, 32 bit
-   - Output : 1, 32 bit
-   - Control Signal : N/A
-   - Description : Adds 4 to the unsigned value in first operand and produces output. For PC (program counter)
-   - Clk cycle : 1
+
+<table width="800">
+  <thead>
+    <tr>
+      <th>Function</th>
+      <th>Clock Cycles</th>
+      <th>Input (64 bit)</th>
+      <th>Output (64 bit)</th>
+      <th colspan=2>Control Signal (2 bit)</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Adder</td>
+      <td align="center">1</td>
+      <td align="center">2</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Adds two signed values</td>
+    </tr>
+    <tr>
+      <td rowspan=2>Shifter</td>
+      <td rowspan=2, align="center">1</td>
+      <td rowspan=2, align="center">2</td>
+      <td rowspan=2, align="center">1</td>
+      <td>0x00</td> 
+      <td>right shift</td>        
+      <td rowspan=2,>Sifts value at first port by value of the second port</td>
+    </tr>
+    <tr>
+      <td>0x01</td>
+      <td>left shift</td>
+    </tr>
+    <tr>
+      <td rowspan=4>Logic</td>
+      <td rowspan=4, align="center">1</td>
+      <td rowspan=4, align="center">2</td>
+      <td rowspan=4, align="center">1</td>
+      <td>0x00</td>
+      <td>NOT</td>        
+      <td rowspan=4,>Bitwise operation</td>
+    </tr>
+    <tr>
+      <td>0x01</td>
+      <td>AND</td>
+    </tr>
+    <tr>
+      <td>0x10</td>
+      <td>OR</td>
+    </tr>
+    <tr>
+      <td>0x11</td>
+      <td>XOR</td>
+    </tr>
+    <tr>
+      <td>Multiplier</td>
+      <td align="center">3</td>
+      <td align="center">2</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Multiplies two signed values</td>
+    </tr>
+    <tr>
+      <td>Divider</td>
+      <td align="center">8</td>
+      <td align="center">2</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Divides two signed values</td>
+    </tr>
+    <tr>
+      <td>Comparator</td>
+      <td align="center">1</td>
+      <td align="center">2</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Compare two signed values, 0 if they are equal else 1</td>
+    </tr>
+    <tr>
+      <td>Two's Compliment</td>
+      <td align="center">1</td>
+      <td align="center">1</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Two's compliment</td>
+    </tr>
+    <tr>
+      <td>Multi-ported Register File</td>
+      <td align="center">1</td>
+      <td align="center">4</td>
+      <td align="center">4</td>
+      <td colspan=2, align="center">Extend register file</td>
+      <td>Note : Supports 4 Concurrent Reads and 2 concurrent Write. Error on same address specified in the same operation.</td>
+    </tr>
+    <tr>
+      <td>Multiplexer</td>
+      <td align="center">0.5</td>
+      <td align="center">4</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center"> 2 bit</td>
+      <td>Routes input depending on the control signal</td>
+    </tr>
+    <tr>
+      <td>Demultiplexer</td>
+      <td align="center">0.5</td>
+      <td align="center">1</td>
+      <td align="center">4</td>
+      <td colspan=2, align="center"> 2 bit</td>
+      <td>Routes input depending on the control signal</td>
+    </tr>
+    <tr>
+      <td>Register</td>
+      <td align="center">0.5</td>
+      <td align="center">1</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Holds a value outside register file</td>
+    </tr>
+    <tr>
+      <td>Control Array (mxn)</td>
+      <td align="center">1</td>
+      <td align="center">n, m bit</td>
+      <td align="center">1, m bit</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>FIFO, pop at every clock. Used to control the flow.</td>
+    </tr>
+    <tr>
+      <td>Add4</td>
+      <td align="center">1, 32 bit</td>
+      <td align="center">1, 32 bit</td>
+      <td align="center">1</td>
+      <td colspan=2, align="center">N/A</td>
+      <td>Adds 4 to the unsigned value in first operand and produces output. For PC (program counter)</td>
+    </tr>
+    <tr>
+      <td rowspan=4>Register File</td>
+      <td rowspan=4, align="center">1</td>
+      <td rowspan=4, align="center">2</td>
+      <td rowspan=4, align="center">2</td>
+      <td>0x00</td>
+      <td>NOP</td>        
+      <td rowspan=4,>Stores 32 register and operate in accordance with control signal <br>
+      Note : Supports 2 Concurrent Reads and 1 Write. Error on same address in RR. 
+      <ul>
+        <li>NOP : The register file is idle</li>
+        <li>R- : Deference address in the first operand and give to first output</li>
+        <li>RR : Deference both first and second operand and give to first and second output</li>
+        <li>W : Store the value on the first operand into the address specified by second operand</li>
+      </ul> 
+      </td>
+    </tr>
+    <tr>
+      <td>0x01</td>
+      <td>R-</td>
+    </tr>
+    <tr>
+      <td>0x10</td>
+      <td>RR</td>
+    </tr>
+    <tr>
+      <td>0x11</td>
+      <td>W</td>
+    </tr>
+  </tbody>
+</table>
+
+ 
