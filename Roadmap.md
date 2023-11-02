@@ -2,7 +2,7 @@
  - Detect hazards to stall the pipeline.
    - Could be solved with interdependent control signals and latching
 
-## Notes:
+## Notes
  - We don't do unsigned operations
 
 ## Tasks
