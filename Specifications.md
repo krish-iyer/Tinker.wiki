@@ -1,3 +1,10 @@
+## Problems
+ - Detect hazards to stall the pipeline.
+   - Could be solved with interdependent control signals and latching
+
+## Notes
+ - We don't do unsigned operations
+
 ## Devices 
  - Adder
    - Input  : 2, 64 bit
