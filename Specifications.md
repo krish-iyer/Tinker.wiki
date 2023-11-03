@@ -1,7 +1,3 @@
-## Notes
- - We don't do unsigned operations
- - For hazards, detect in ID and schedule it accordingly
-
 ## Specification Table
 
 <table width="850">
@@ -230,5 +226,9 @@
     </tr>
   </tbody>
 </table>
+
+> ## **Notes**
+ - The interpretation of the value depends on the instruction that manipulates it. For example, a value R0 can hold a 64-bit signed integer, a 64-bit unsigned integer, a 64-bit Boolean array, a 64-bit double-precision number, or any other interpretation.
+ - For hazards, detect in ID and schedule it accordingly
 
 
