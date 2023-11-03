@@ -39,7 +39,7 @@
     <tr>
       <td> Floating Point Arithmetic </td>
       <td> Double Precision <br> 
-        Note : Does not support single-precision floating point arithmetic
+        <blockquote> <strong>Note</strong> : Does not support single-precision floating point arithmetic </blockquote>
       </td>
     </tr>
     <tr>
@@ -153,7 +153,7 @@
       <td align="center">4</td>
       <td align="center">4</td>
       <td colspan=2, align="center">Extend register file</td>
-      <td>Note : Supports 4 Concurrent Reads and 2 concurrent Write. Error on same address specified in the same operation.</td>
+      <td><blockquote> <strong>Note</strong> : Supports 4 Concurrent Reads and 2 concurrent Write. Error on same address specified in the same operation. </blockquote></td>
     </tr>
     <tr>
       <td>Multiplexer</td>
@@ -203,7 +203,7 @@
       <td>0x00</td>
       <td>NOP</td>        
       <td rowspan=4,>Stores 32 register and operate in accordance with control signal <br>
-      Note : Supports 2 Concurrent Reads and 1 Write. Error on same address in RR. 
+      <blockquote> <strong>Note</strong> : Supports 2 Concurrent Reads and 1 Write. Error on same address in RR.  </blockquote>
       <ul>
         <li>NOP : The register file is idle</li>
         <li>R- : Deference address in the first operand and give to first output</li>
