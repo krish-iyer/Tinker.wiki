@@ -4,7 +4,7 @@
 
 ## Specification Table
 
-<table width="550">
+<table width="850">
   <thead>
     <tr>
       <th>Function</th>
@@ -34,12 +34,14 @@
     </tr>
     <tr>
       <td> Instruction Length </td>
-      <td> 4 Byte <br> 
-      <ul>
-        <li> 5 bit : Opcode </li>
-        <li> (3 nos * 5 bit) bit : Register Specifier 
-        <li> 12 bit : Literal </li>
-      </ul>
+      <td>
+        <pre><code>
+        +----------++----------++----------++----------++----------+
+        | OP. Code ||    rs    ||    r1    ||    r2    ||     L    | 
+        +----------++----------++----------++----------++----------+
+        0          4           9           14          19          31    
+        +------------------------ 4 Byte --------------------------+
+        </pre></code>
       </td>
     </tr>
     <tr>
@@ -227,4 +229,4 @@
   </tbody>
 </table>
 
- 
+
