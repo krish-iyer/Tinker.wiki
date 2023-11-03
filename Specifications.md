@@ -2,6 +2,63 @@
  - We don't do unsigned operations
  - For hazards, detect in ID and schedule it accordingly
 
+## Specification Table
+
+<table width="550">
+  <thead>
+    <tr>
+      <th>Function</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td> Byte Format </td>
+      <td> Little Endian </td>
+    </tr>
+    <tr>
+      <td> Internal Register Size </td>
+      <td> 64 Bit</td>
+    </tr>
+    <tr>
+      <td> General Purpose Registers </td>
+      <td> 32 : R0 - R31</td>
+    </tr>
+    <tr>
+      <td> Stack Pointer </td>
+      <td> R31 </td>
+    </tr>
+    <tr>
+      <td> State Flags </td>
+      <td> Not implemented  </td>
+    </tr>
+    <tr>
+      <td> Instruction Length </td>
+      <td> 4 Byte <br> 
+      <ul>
+        <li> 5 bit : Opcode </li>
+        <li> (3 nos * 5 bit) bit : Register Specifier 
+        <li> 12 bit : Literal </li>
+      </ul>
+      </td>
+    </tr>
+    <tr>
+      <td> Integer Arithmetic </td>
+      <td> 64 bit signed format </td>
+    </tr>
+    <tr>
+      <td> Floating Point Arithmetic </td>
+      <td> Double Precision <br> 
+        Note : Does not support single-precision floating point arithmetic
+      </td>
+    </tr>
+    <tr>
+      <td> Double Precision Standard </td>
+      <td> IEEE 754-2000 </td>
+    </tr>
+  </tbody>
+</table>
+
 ## Devices 
 
 <table width="800">
