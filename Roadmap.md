@@ -6,6 +6,7 @@
    - [ ] Logic @krish-iyer
    - [ ] Comparator @MFShams
    - [ ] Divider @Rb-Ach
+     - [ ] Division algorithm using DSP block w/ pipeline of 11 cycles
    - [ ] Multiplier @krish-iyer
    - [ ] Two's Compliment @MFShams
    - [ ] Multi-ported Register File @Rb-Ach
