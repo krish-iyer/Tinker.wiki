@@ -7,9 +7,7 @@
    - [ ] Comparator @MFShams
    - [ ] Divider @Rb-Ach
      - > Find a division algorithm using DSP block w/ pipeline of 11 cycles
-   - [ ] Multiplier @krish-iyer
-     - > Try lowest pipeline possible in the DSP block and perform a pipeline outside to do the area optimisation.
-     - > DSP48E only let's you implement 25x18 bit multiplication.   
+   - [x] Multiplier @krish-iyer
    - [ ] Two's Compliment @MFShams
    - [ ] Multi-ported Register File @Rb-Ach
    - [ ] Multiplexer @krish-iyer
