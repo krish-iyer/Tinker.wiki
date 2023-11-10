@@ -10,7 +10,7 @@
    - [x] Multiplier @krish-iyer
    - [ ] Two's Compliment @MFShams
    - [ ] Multi-ported Register File @Rb-Ach
-   - [ ] Multiplexer @krish-iyer
+   - [x] Multiplexer @krish-iyer
    - [ ] Demultiplexer @MFShams
    - [ ] Register @Rb-Ach 
    - [ ] Control Array (mxn) @krish-iyer
