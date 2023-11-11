@@ -1,4 +1,4 @@
-Before pushing some code into the **main** branch. You need to **fork** the repository. Now a copy of the repository will be available at **username/Tinker**. You need to clone this branch or change remote URL.Now create a new **branch** from **main** branch.
+Before pushing some code into the **main** branch. You need to **fork** the repository. Now a copy of the repository will be available at **username/Tinker**. You need to clone this repository or change remote URL and create a new **branch** from **main** branch.
 
 ```sh
 $ git checkout -b "dev" origin/main
