@@ -11,7 +11,7 @@
    - [ ] Two's Compliment @MFShams
    - [ ] Multi-ported Register File @Rb-Ach
    - [x] Multiplexer @krish-iyer
-   - [ ] Demultiplexer @MFShams
+   - [x] Demultiplexer @MFShams
    - [ ] Register @Rb-Ach 
    - [ ] Control Array (mxn) @krish-iyer
    - [ ] Add4 @MFShams
