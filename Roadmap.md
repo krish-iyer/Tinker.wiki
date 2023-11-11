@@ -3,7 +3,7 @@
  - [ ] Implement Devices with Unit tests
    - [ ] Adder @MFShams
    - [ ] Shifter @Rb-Ach
-   - [ ] Logic @krish-iyer
+   - [x] Logic @krish-iyer
    - [ ] Comparator @MFShams
    - [ ] Divider @Rb-Ach
      - > Find a division algorithm using DSP block w/ pipeline of 11 cycles
