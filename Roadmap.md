@@ -15,7 +15,7 @@
    - [x] Register @Rb-Ach 
    - [ ] Control Array (mxn) @krish-iyer (TBD with Prof.)
    - [ ] Add4 @MFShams
-   - [ ] Register File @Rb-Ach
+   - [x] Register File @Rb-Ach
  - [ ] Create connections between Devices
  - [ ] Define control signals for instruction issue
  - [ ] Testing individual instructions
