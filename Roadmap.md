@@ -2,7 +2,7 @@
  - [ ] Extend multi-ported register file @krish-iyer
  - [ ] Implement Devices with Unit tests
    - [ ] Adder @MFShams
-   - [ ] Shifter @Rb-Ach
+   - [x] Shifter @Rb-Ach
    - [x] Logic @krish-iyer
    - [ ] Comparator @MFShams
    - [ ] Divider @Rb-Ach
