@@ -12,10 +12,10 @@
    - [ ] Multi-ported Register File @Rb-Ach
    - [x] Multiplexer @krish-iyer
    - [x] Demultiplexer @MFShams
-   - [ ] Register @Rb-Ach 
+   - [x] Register @Rb-Ach 
    - [ ] Control Array (mxn) @krish-iyer (TBD with Prof.)
    - [ ] Add4 @MFShams
-   - [x] Register File @Rb-Ach
+   - [ ] Register File @Rb-Ach
  - [ ] Create connections between Devices
  - [ ] Define control signals for instruction issue
  - [ ] Testing individual instructions
