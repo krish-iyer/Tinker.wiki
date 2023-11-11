@@ -103,3 +103,14 @@ For help
 $ cd Tinker
 $ ./tests/bin/verify -h
 ```
+
+## Vivado Simulation in TCL mode
+
+```sh
+$ vivado -mode tcl
+vivado% open_project demux.xpr
+vivado% export_simulation -runtime 2ms
+vivado% launch_simulation
+vivado% close_sim
+vivado% close_project
+```

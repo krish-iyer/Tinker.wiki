@@ -21,5 +21,5 @@ $ git remote -v
 To be safe **always** update the repository before commiting any new changes.
 
 ```sh
-$ git pull --all
+$ git pull origin master
 ```
