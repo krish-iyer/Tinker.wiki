@@ -13,7 +13,7 @@
    - [x] Multiplexer @krish-iyer
    - [x] Demultiplexer @MFShams
    - [ ] Register @Rb-Ach 
-   - [ ] Control Array (mxn) @krish-iyer
+   - [ ] Control Array (mxn) @krish-iyer (TBD with Prof.)
    - [ ] Add4 @MFShams
    - [ ] Register File @Rb-Ach
  - [ ] Create connections between Devices
