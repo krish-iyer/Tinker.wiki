@@ -9,7 +9,7 @@
      - > Find a division algorithm using DSP block w/ pipeline of 11 cycles
    - [x] Multiplier @krish-iyer
    - [ ] Two's Compliment @MFShams
-   - [ ] Multi-ported Register File @Rb-Ach
+   - [x] Multi-ported Register File @Rb-Ach
    - [x] Multiplexer @krish-iyer
    - [x] Demultiplexer @MFShams
    - [x] Register @Rb-Ach 
